@@ -32,23 +32,51 @@ Google hacking, also known as Google dorking, is a technique that involves using
 
 site: This operator allows you to search for pages that are within a specific website or domain. For example, "site:example.com" would search for pages that are on the example.com domain.
 Following searches for all the sites that is in the domain yahoo.com
+## Output
+
+<img width="1920" height="922" alt="image" src="https://github.com/user-attachments/assets/09476c74-2926-44a8-a7f4-ab4e2d39365b" />
+
+
+
 
 filetype: This operator allows you to search for files of a specific type. For example, "filetype:pdf" would search for all PDF files.
 Following searches for pdf file in the domain yahoo.com
 
+## Output
+
+<img width="1920" height="922" alt="image" src="https://github.com/user-attachments/assets/57cb47d3-dece-459b-9e78-33fe97b0f0a3" />
 
 
 intext: This operator allows you to search for pages that contain specific text within the body of the page. For example, "intext:password" would search for pages that contain the word "password" within the body of the page.
 
+## Output
+
+<img width="1920" height="922" alt="image" src="https://github.com/user-attachments/assets/b2ad9708-d9ee-4808-809d-31212d349f45" />
+
 
 inurl: This operator allows you to search for pages that contain specific text within the URL. For example, "inurl:admin" would search for pages that contain the word "admin" within the URL.
 
+## Output
+
+<img width="1920" height="922" alt="image" src="https://github.com/user-attachments/assets/333b8e2e-bee9-4251-8ced-0e204f3ef4a0" />
+
+
 intitle: This operator allows you to search for pages that contain specific text within the title tag. For example, "intitle:index of" would search for pages that contain "index of" within the title tag.
+
+## Output
+
+<img width="1920" height="922" alt="image" src="https://github.com/user-attachments/assets/273ad44c-aea4-4cb7-bdc2-c3c9a64636b3" />
+
 
 link: This operator allows you to search for pages that link to a specific URL. For example, "link:example.com" would search for pages that link to the example.com domain.
 
-cache: This operator allows you to view the cached version of a page. For example, "cache:example.com" would show the cached version of the example.com website.
+## Output
 
+<img width="1920" height="922" alt="image" src="https://github.com/user-attachments/assets/f1894ec6-41f1-4d10-a243-dc08748aa9e9" />
+
+
+
+cache: This operator allows you to view the cached version of a page. For example, "cache:example.com" would show the cached version of the example.com website.
  
 ## DNS Enumeration
 
@@ -92,6 +120,8 @@ Username guessing tool primarily for use against the default Solaris SMTP servic
 
 
 In metasploit list all the usernames using head /etc/passwd or cat /etc/passwd:
+<img width="463" height="234" alt="image" src="https://github.com/user-attachments/assets/9456a932-f595-44ba-af25-7376a7499fa3" />
+
 
 select any username in the first column of the above file and check the same
 ![sm](./images3/smtp.png)
